@@ -7,7 +7,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-+20%20100%20586%208765-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201005868765)
-[![Email](https://img.shields.io/badge/Email-wael.yousef%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wael.yousef@gmail.com)
+[![Email](https://img.shields.io/badge/Email-waelsony60%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:waelsony60@gmail.com)
 [![YouTube](https://img.shields.io/badge/YouTube-@kolomotahshop-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@kolomotahshop)
 
 </div>
@@ -19,7 +19,7 @@
 I am a **Business Analyst & Data Analyst** bridging real-world enterprise operations with data-driven software design and **BABOK v3** governance frameworks.
 
 * 🏥 **Current Role:** Auditing & governing corporate employee medical claims at **West Delta Electricity Production Company** (*شركة غرب الدلتا لإنتاج الكهرباء*).
-* ⚡ **Prior Experience:** Extensive background in Commercial Affairs and managing High-Voltage / Major Consumer Accounts at the **Electricity Distribution Company** (*شركة توزيع الكهرباء - كبار المشتركين*).
+* ⚡ **Prior Experience:** Extensive background in Commercial Affairs and managing High-Voltage / Major Consumer Accounts at the **Upper Egypt Electricity Distribution Company (UEEDC)** (*شركة مصر العليا لتوزيع الكهرباء - كبار المشتركين*).
 * 🛠️ **Core Specialty:** Transforming manual, error-prone administrative & financial workflows into automated, audit-proof digital systems (SQL, Python, Power BI, BPMN 2.0, Jira, & n8n).
 
 ---
@@ -64,6 +64,6 @@ BI & Automation    │ Power BI (DAX) • Tableau • n8n Workflows • Draw.io 
 ### 🤝 Let's Collaborate!
 *Open to Business Analysis, Data Analytics, Process Optimization, and Enterprise System Consulting.*
 
-📞 **Phone / WhatsApp:** `+20 100 586 8765` | 📧 **Email:** `wael.yousef@gmail.com`
+📞 **Phone / WhatsApp:** `+20 100 586 8765` | 📧 **Email:** `waelsony60@gmail.com`
 
 </div>
